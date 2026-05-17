@@ -1,6 +1,5 @@
 // 5.3.3 by uskova
 
-// Параметры дисплея
 #define SCREEN_WIDTH 128
 #define SCREEN_HEIGHT 64
 #define CENTER_X (SCREEN_WIDTH / 2)
